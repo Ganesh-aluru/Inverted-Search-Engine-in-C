@@ -1,0 +1,17 @@
+#0;are;3;f1.txt;1;f2.txt;1;f3.txt;1;#
+#0;am;2;f2.txt;1;f3.txt;1;#
+#5;fine;2;f2.txt;1;f3.txt;1;#
+#6;Ganesh;1;f6.txt;1;#
+#7;Hi;2;f1.txt;1;f3.txt;1;#
+#7;how;3;f1.txt;1;f2.txt;1;f3.txt;1;#
+#8;i;1;f2.txt;1;#
+#8;I;1;f3.txt;1;#
+#12;Manoj;1;f6.txt;1;#
+#15;Prashanth;1;f6.txt;1;#
+#18;Shreyas;1;f6.txt;1;#
+#18;Srihari;1;f6.txt;1;#
+#19;to;1;f1.txt;1;#
+#21;Venkat;1;f6.txt;1;#
+#22;welcome;1;f1.txt;1;#
+#24;you;3;f1.txt;1;f2.txt;1;f3.txt;1;#
+#25;zoo;1;f1.txt;1;#
